@@ -4,7 +4,7 @@ A production-grade Quantitative Finance Backtesting Engine in Python, simulating
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 *   **Dynamic Hedge Tracking**: Implements an online **Kalman Filter** on log prices to capture time-varying beta coefficients and intercept spreads (percentage-based modeling).
 *   **Adaptive Rolling Z-Scores**: Uses rolling-window Z-score normalization scaled to each pair's mean-reversion half-life, avoiding expanding-window variance compression.
@@ -19,7 +19,7 @@ A production-grade Quantitative Finance Backtesting Engine in Python, simulating
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 pairs_trading/
@@ -47,7 +47,7 @@ pairs_trading/
 
 ---
 
-## ⚙️ Installation & Usage
+## Installation & Usage
 
 ### 1. Set Up Environment
 Ensure you have Python 3.8+ installed. Set up the virtual environment:
@@ -65,7 +65,7 @@ python main.py
 
 ---
 
-## 📈 Strategy Pipeline Details
+## Strategy Pipeline Details
 
 ```mermaid
 graph TD
@@ -93,7 +93,7 @@ graph TD
 
 ---
 
-## 📊 Backtest Performance (1 bps Slippage)
+## Backtest Performance (1 bps Slippage)
 
 *Out-of-sample results generated from test split data:*
 
