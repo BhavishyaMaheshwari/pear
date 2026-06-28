@@ -1,4 +1,5 @@
 # Premium Pairs Trading Strategy System with ML Signal Generation
+#### Pair - Pear get it?
 
 A production-grade Quantitative Finance Backtesting Engine in Python, simulating a high-frequency (daily) pairs trading strategy on large-cap NSE equities. The pipeline dynamically tracks hedge ratios, applies LightGBM classifier models to filter entry signals, implements fractional Kelly Kelly position sizing with safety rules, and evaluates transaction cost sensitivity (slippage) across multiple levels.
 
