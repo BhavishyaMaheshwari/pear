@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/prices.csv
+models/lgbm_model*.pkl
